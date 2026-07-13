@@ -25,6 +25,7 @@ I have published several papers at the top international AI conferences.
 I will continue striving for academic excellence and impactful research.
 
 # 🔥 News
+- *2026.6*: &nbsp; Started a research internship at <a href="https://mi.cn/">Xiaomi</a>, focusing on GUI agents under the supervision of <a href="https://gpengzhi.github.io/">Pengzhi Gao</a>.
 - *2025.10*: &nbsp;🎉🎉 Attended the workshop of Balanced Multimodal Learning @TechBeat! Thanks for the invitation from Dr. <a href="https://echo0409.github.io/">Yake Wei</a>!
 - *2025.06*: &nbsp;🎉🎉 Graduate from Southeast University (SEU)!
 - *2025.05*: &nbsp;🎉🎉 One paper accepted by ICML2025 thanks to all co-authors!
