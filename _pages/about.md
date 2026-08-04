@@ -25,7 +25,7 @@ I have published several papers at the top international AI conferences.
 I will continue striving for academic excellence and impactful research.
 
 # 🔥 News
-- *2026.6*: &nbsp; Started a research internship at <a href="https://mi.cn/">Xiaomi</a>, focusing on GUI agents under the supervision of <a href="https://gpengzhi.github.io/">Pengzhi Gao</a>.
+- *2026.06*: &nbsp;🎉🎉 Started a research internship at <a href="https://mi.cn/">Xiaomi</a>, focusing on Agent self-evolution under the supervision of <a href="https://gpengzhi.github.io/">Pengzhi Gao</a>.
 - *2025.10*: &nbsp;🎉🎉 Attended the workshop of Balanced Multimodal Learning @TechBeat! Thanks for the invitation from Dr. <a href="https://echo0409.github.io/">Yake Wei</a>!
 - *2025.06*: &nbsp;🎉🎉 Graduate from Southeast University (SEU)!
 - *2025.05*: &nbsp;🎉🎉 One paper accepted by ICML2025 thanks to all co-authors!
@@ -70,7 +70,9 @@ A full publication list is available on my [google scholar](https://scholar.goog
 - Teacher (Enterprise), LLM Principles and Applications, Southwest Minzu University
 
 # 💻 Internships
-- *2024.08 - 2025.01*, Tuoersi Information Technology, China.
+- *2026.07 - 2027.01*, Xiaomi Inc., Agent Research Internship, China.
+- *2024.08 - 2025.02*, Tuoersi Information Technology, LLM Application Internship, China.
+- 
 
 # ✨ Miscellaneous
 - 👾 I LOVE Pokémon!
