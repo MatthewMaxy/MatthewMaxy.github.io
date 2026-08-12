@@ -53,6 +53,12 @@ A full publication list is available on my [google scholar](https://scholar.goog
 </div>
 
 <div class='paper-box-text' markdown="1">
+- [Balancing Multimodal Learning through Label Space Reshaping](https://arxiv.org/abs/2605.28869) \\
+  **Xiaoyu Ma**, Weijie Zhang\*, Yuanhao Gao, Han Miao, Yongjian Deng, Hao Chen\\
+  **[Preprint]** | <a href="https://arxiv.org/pdf/2605.28869" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> 
+</div>
+
+<div class='paper-box-text' markdown="1">
 - [Mixup Helps Understanding Multimodal Video Better](https://arxiv.org/pdf/2510.10986) \\
   **Xiaoyu Ma**, Ding Ding, Hao Chen.\\
   **[Preprint]** | <a href="https://arxiv.org/pdf/2510.10986" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> 
@@ -65,14 +71,13 @@ A full publication list is available on my [google scholar](https://scholar.goog
 - *2022 - 2023* Outstanding Student Cadre of Southeast University
 
 # 🪄 Professional Service
-- Reviewer: TOMM, ICML, ICCV, AAAI, ICLR
+- Reviewer: TPAMI, NeurIPS, TOMM, ICML, ICCV, AAAI, ICLR
 - Teaching Assistant, Computer Vision, Southeast University
 - Teacher (Enterprise), LLM Principles and Applications, Southwest Minzu University
 
 # 💻 Internships
 - *2026.07 - 2027.01*, Xiaomi Inc., Agent Research Internship, China.
 - *2024.08 - 2025.02*, Tuoersi Information Technology, LLM Application Internship, China.
-- 
 
 # ✨ Miscellaneous
 - 👾 I LOVE Pokémon!
