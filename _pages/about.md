@@ -25,7 +25,8 @@ I have published several papers at the top international AI conferences.
 I will continue striving for academic excellence and impactful research.
 
 # 🔥 News
-- *2026.06*: &nbsp;🎉🎉 Started a research internship at <a href="https://mi.cn/">Xiaomi</a>, focusing on Agent self-evolution under the supervision of <a href="https://gpengzhi.github.io/">Pengzhi Gao</a>.
+- *2026.12*: &nbsp;🎉🎉 One paper accepted by ICLR2026 thanks to all co-authors!
+- *2026.06*: &nbsp;✍️ Started a research internship at <a href="https://mi.cn/">Xiaomi</a>, focusing on Agent self-evolution under the supervision of <a href="https://gpengzhi.github.io/">Pengzhi Gao</a>.
 - *2025.10*: &nbsp;🎉🎉 Attended the workshop of Balanced Multimodal Learning @TechBeat! Thanks for the invitation from Dr. <a href="https://echo0409.github.io/">Yake Wei</a>!
 - *2025.06*: &nbsp;🎉🎉 Graduate from Southeast University (SEU)!
 - *2025.05*: &nbsp;🎉🎉 One paper accepted by ICML2025 thanks to all co-authors!
@@ -40,6 +41,12 @@ I will continue striving for academic excellence and impactful research.
 A full publication list is available on my [google scholar](https://scholar.google.com/citations?user=GA1AVy8AAAAJ&hl=zh-CN) page.
 
 (* denotes equal contribution)
+<div class='paper-box-text' markdown="1">
+- Presence Is Not Faithfulness: Figurative Vehicle Intrusion in Text-to-Image Generation \\
+  **Xiaoyu Ma**, Chen Yang, Hao Chen.\\
+  **[ICLR, 2026]** | <a href="https://arxiv.org/abs/2609.32188" target="_blank"><img src='https://img.shields.io/badge/PDF-181717?style=flat&logo=arXiv&logoColor=red' alt='PDF'></a> | <a href="" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a> 
+</div>
+
 <div class='paper-box-text' markdown="1">
 - Improving Multimodal Learning Balance and Sufficiency through Data Remixing \\
   **Xiaoyu Ma**, Hao Chen, Yongjian Deng.\\
